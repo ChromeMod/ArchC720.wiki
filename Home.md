@@ -1,3 +1,3 @@
-Welcome to the C720 wiki!  This wiki will guide you through the processes of installing Arch Linux on an Acer C720 Chromebook; from setting SeaBIOS to default, through to configuration of the touchpad.
+Welcome to the ArchC720 wiki!  This wiki will guide you through the processes of installing Arch Linux on an Acer C720 Chromebook; from setting SeaBIOS to default, through to configuration of the touchpad.
 
 **Caveat**: Certain steps may result in bricking your C720 - though these guides have worked for others, they may not work for you.  Only follow through with these guide if you consider yourself an advanced user, and are willing to accept the potential risks involved.  The author(s) and editor(s) of this wiki shall not be held responsible for the results.
